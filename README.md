@@ -1,3 +1,5 @@
+<!-- yeet:user-friendly-title: Inspect container network traffic -->
+
 # `container-traffic`
 
 > **htop for your containers' HTTP.** Every request each container serves, ranked by what's actually wrong with it.
